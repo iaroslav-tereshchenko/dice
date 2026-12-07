@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+h1 {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    padding: 30px 15px;
+    background: linear-gradient(180deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+
+    .game-info {
+        color: rgba(237, 221, 83, 1);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 40px;
+    }
+
+    .throw-dice-button {
+        font-weight: 600;
+        text-transform: capitalize;
+        color: rgba(42, 123, 155, 1);
+        width: 200px;
+        height: 30px;
+        border-radius: 5px;
+        border: 2px solid rgba(237, 221, 83, 1);
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, .15);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        cursor: pointer;
+    }
+}
+
+.dice-container {
+    display: flex;
+    gap: 30px;
+
+    .dice {
+        height: 150px;
+        width: 150px;
+    }
+    
+    .dice-red {
+        color: rgba(255, 0, 0, 0.9);
+    }
+    
+    .dice-blue {
+        color: rgba(0, 0, 255, 0.8);
+    }
+}
